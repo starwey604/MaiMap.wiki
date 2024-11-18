@@ -15,4 +15,13 @@
 - Response: `arcade[]`[类型参考](https://github.com/MoonBite666/MaiMap/blob/master/types/arcades.ts)
 - 示例：
 ![image](https://github.com/user-attachments/assets/55f56c52-d2f6-4c94-b5a7-478e632e3dee)
-
+#### 通过ID获取机厅
+- 提示：机厅ID实为华立官网机厅列表的index
+- BASE_URL:
+  ```https://maimap.tech/arcades/get/byId?id=250```
+- Method: `GET`
+- Params:
+  - `id`:机厅ID,number,必填;
+- Response: `arcade` [类型参考](https://github.com/MoonBite666/MaiMap/blob/master/types/arcades.ts)
+#### 其它
+待更新……
